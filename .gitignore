@@ -1,0 +1,8 @@
+# Ignore dataset folder
+creditcard.csv/
+
+# Ignore conda environment
+.env/
+.conda/
+env/
+llms/
